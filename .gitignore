@@ -1,0 +1,6 @@
+*.user
+*.autosave
+build/
+build-*/
+*.pro.user*
+CMakeLists.txt.user*
